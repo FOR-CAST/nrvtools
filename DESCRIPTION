@@ -24,6 +24,7 @@ Imports:
     ggplot2,
     landscapemetrics,
     methods,
+    parallel,
     purrr,
     rlang,
     scales,
@@ -38,10 +39,16 @@ Suggests:
     future,
     future.callr,
     knitr,
+    LandR,
+    LandWebUtils,
     qs2,
     rmarkdown,
+    SpaDES.core,
     testthat (>= 3.0.0),
     withr
+Remotes:
+    PredictiveEcology/LandR@development,
+    PredictiveEcology/LandWebUtils@development
 Config/testthat/edition: 3
 Encoding: UTF-8
 VignetteBuilder: knitr
